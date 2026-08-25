@@ -1,0 +1,26 @@
+seed: 20260825
+
+paths:
+  duckdb: data/sentinel.duckdb
+  artifacts: artifacts
+  reports: reports
+
+dataset:
+  start_date: "2025-01-01"
+  end_date:   "2025-04-30"
+  n_customers: 8000
+  n_orders_target: 45000
+  base_abuse_rate: 0.032
+  ring_share_of_abuse: 0.65
+  legit_return_rate: 0.11
+  label_noise_rate: 0.02
+  label_delay_days: [30, 45]
+
+split:
+  train:  ["2025-01-01", "2025-02-28"]
+  calib:  ["2025-03-01", "2025-03-31"]
+  test:   ["2025-04-01", "2025-04-30"]
+
+model:
+  type: lightgbm
+  calibration: isotonic

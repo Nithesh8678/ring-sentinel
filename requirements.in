@@ -1,0 +1,35 @@
+# Unpinned source list. P0.1 generates the pinned requirements.txt via:
+#   pip install -r requirements.in && pip freeze > requirements.txt
+# Never hand-write a version number into requirements.txt.
+
+# core
+duckdb
+pandas
+numpy
+pyyaml
+
+# data generation
+faker
+
+# entity resolution
+rapidfuzz
+networkx
+python-louvain
+
+# model
+lightgbm
+scikit-learn
+shap
+
+# api
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# llm
+anthropic
+
+# dev
+pytest
+ruff

@@ -1,0 +1,11 @@
+# Single source of truth for the cost model. The frontend panel overrides these
+# at request time via POST /whatif; it never edits this file.
+avg_customer_ltv_inr: 8900
+analyst_review_cost_inr: 45
+analyst_daily_capacity: 50
+challenge_abandon_prob_legit: 0.09
+challenge_deter_prob_abuse: 0.72
+block_appeal_recovery_prob: 0.40
+forward_shipping_inr: 70
+reverse_shipping_inr: 90
+restock_loss_rate: 0.55
